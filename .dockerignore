@@ -1,0 +1,128 @@
+##########################################
+# Git
+##########################################
+.git
+.gitignore
+.gitattributes
+
+##########################################
+# IDE Files
+##########################################
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+##########################################
+# OS Files
+##########################################
+.DS_Store
+Thumbs.db
+
+##########################################
+# Maven Build Output
+##########################################
+target/*
+!target/*.jar
+
+target/classes/
+tar*et/test-classes/
+target/generated-sources/
+target/generated-test-sources/
+target/maven-archiver/
+target/maven-status/
+target/site/
+
+##########################################
+# Maven Cache
+##########################################
+.mvn/wra*per/maven-wrapper.jar
+
+##########################################
+#*Logs
+##########################################
+logs/
+*.log
+
+##########################################
+# Test Reports
+##########################################
+surefire-reports/
+failsafe-reports/
+
+##########################################
+# Coverage
+##########################################
+coverage*
+jacoco.exec
+jacoco/
+
+##########################################
+# *emporary Files
+##########################################
+tmp/
+temp/
+*.tmp
+
+##########################################
+# Documentation
+##########################################
+README.md
+CHANGELOG.md
+docs/
+
+##########################################
+# Kubernetes Files (Optional)
+##########################################
+# Keep only if Dockerfile copies opentelemetry jar from k8s path
+
+k8s/*
+!k8s/opentelemetry/
+!k8s/opentelemetry/opentelemetry-javaagent.jar
+
+##########################################
+# Security
+##########################################
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+
+.env
+.env.*
+
+##########################################
+# Archive Files
+##########################################
+*.zip
+*.tar
+*.tar.gz
+*.ra*
+
+##########################################
+# Test Data
+##########################################
+test-data/
+samples/
+mock-data/
+
+##########################################
+# Node Artifacts
+##########################################
+node_modules/
+dist/
+build/
+
+#########################################
+# Docker Files Not Required Inside Image
+#########################################
+docker-compose.yml
+docker-compose.yaml
+
+##########################################
+# Trivy Reports
+##########################################
+trivy-report*
+trivy-results*
